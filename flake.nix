@@ -17,7 +17,7 @@
       packages = forAllSystems (system:
         let 
           pkgs = nixpkgsFor.${system};
-          pkg_version = "5.67.0";
+          pkg_version = "5.68.0";
           # Map nix system names to download names for muster releases
           name_mapping = {
             "x86_64-linux" = "linux-amd64";
@@ -27,10 +27,10 @@
           };
           # Hashes for the different architectures, calculated using ./calc_hashes.sh
           source_hashes = {
-            "linux-amd64" = "c1Gd7lcNYRLFyh1eaJ4+9l3TrrmhiuBAlLzWn7v++kI=";
-            "linux-arm64" = "ilgLXsrsg+gL8HPFF8O3kB/MAPghyoKrdr02h0MRvtc=";
-            "darwin-amd64" = "CV4piFxUcAc/vM09DP7snEC5hgHlBbJe+FLE59T6B4k=";
-            "darwin-arm64" = "sVC9EDk0fRE3WIxzkzm82Oe8ue9a/a1RSpy2s82UuRY=";
+            "linux-amd64" = "wBeLy5PhC8tuDzjnlSlSEjoV21UGlr6uRzwhWdHfpCQ=";
+            "linux-arm64" = "xBEKCQUUe8j7/Coo6bPya59opJmeBQdNwHuHumSdJeI=";
+            "darwin-amd64" = "tQ7JGdSIoyL7dIEPV4+g6XW3qT47n4e5/qWhZafDYuU=";
+            "darwin-arm64" = "Kzzgu59RB+uTPTaqtBBuUuWczNWplapWVghgHGY+KZE=";
           };
         in rec {
           muster = pkgs.stdenv.mkDerivation rec {
